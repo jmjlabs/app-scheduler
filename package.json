@@ -1,0 +1,18 @@
+{
+  "name": "@jmjlabs/app-scheduler",
+  "version": "1.0.0",
+  "description": "Appointment & availability scheduling engine built on Bun and SQLite WAL featuring timezone-normalized interval arithmetic, buffer-padded double-booking prevention, and RFC 5545 iCalendar (.ics) invite generation.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "build": "bun run scripts/build.ts",
+    "test": "bun test",
+    "typecheck": "bunx tsc --noEmit",
+    "lint": "bunx tsc --noEmit"
+  },
+  "devDependencies": {
+    "bun-types": "^1.2.0",
+    "typescript": "^5.7.0"
+  }
+}
